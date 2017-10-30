@@ -1,5 +1,7 @@
-Welcome to the network wiki!
-## 제목
+***
+## Welcome to the SoftStory! 
+***
+
 여기는 본문
 
 * 리스트 1
