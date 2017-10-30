@@ -7,7 +7,7 @@
 > _what is softstory?_
 ```
 
-- Space for talking and advicing about **code**.
+- Space for talking and advicing about **굵게**.
   Furthermore, communication space for talking our questions and worries. 
 
 ```
