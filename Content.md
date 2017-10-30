@@ -9,7 +9,7 @@
 Select language and course -> Submit -> Server select 2 people randomly
 
 3. Messenger
-Chating with real friend and person who answered recently
+Chatting with real friend and person who answered recently
 
 4. Character
 According to the response score, the character change.
