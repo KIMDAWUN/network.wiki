@@ -2,7 +2,7 @@
 # SoftStory! 
 ***
 
-![github](http://mimgnews1.naver.net/image/416/2013/11/19/30000334573_59_20131119104605.jpg?type=w540)
+![github](C:\Users\well\Desktop.png)
 
 > _what is softstory?_
 ```
