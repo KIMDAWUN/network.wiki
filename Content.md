@@ -1,32 +1,50 @@
 ****
-> _content_
+> ### **_content_**
 
-````
 
-1. Sign up & Login
+***
+
+1. **Sign up & Login** 
 (name, student number, year, confident language, taken course, taking course)
-
-2. Asking question
+<br>
+    
+2. **Asking question** 
 Select language and course -> Submit -> Server select 2 people randomly
 
-3. Messenger
+<br>
+
+3. **Messenger** 
 Chatting with real friend and person who answered recently
 
-4. Character
+<br>
+<br>
+
+![character](http://postfiles1.naver.net/MjAxNzEwMzBfNjIg/MDAxNTA5MzYyMDU5NDk0.SXjT_OfFaf0x_4ZdEwQkHYd1i1AzMwGYmdX2HCBTyb8g.q3cQsAXMdb8iJUKgmoSmMyFBo414n1Nv3dAOiLGY49Qg.PNG.sg04041/Character.png?type=w773)
+
+4. **Character** 
 According to the response score, the character change.
 
-5. Setting
+<br>
+<br>
+
+5. **Setting** 
 For person who doesn’t want to get a push message.
 
-6. Schedule
+<br>
+<br>
+
+![schedule](http://postfiles12.naver.net/MjAxNzEwMzBfMTg1/MDAxNTA5MzYyMDY2MzU5.bu3qj19eSNohvgl9oQvKGBIOFg953CT4jxarAsB7HeQg.teCYhS9E5XwT-LLJZwKEincqjPNbvamBBEejCRHmBBgg.PNG.sg04041/timeline.png?type=w773)
+
+6. **Schedule** 
 Show assignment deadline and department schedule with graphics.
 
 
+***
 
 
-````
+<br>
 
-> _key features_
+> ### _key features_
 
 ````
 
@@ -34,12 +52,10 @@ Show assignment deadline and department schedule with graphics.
      -> Selecting specific person is more effective to get response.
  
 2. Prevent cheating problem
-     -> If someone cheat other's idea or code, then get warning. 
-        When someone get 3 warnings, then that person will be kicked out.
+     -> If someone cheat other's idea or code, then get warning. When someone get 3 warnings, then that person will be kicked out.
 
 3. Person who answered question get advantage
-     ->Person who answered many question get advantages. 
-       According score, user raise character and can get present.
+     ->Person who answered many question get advantages. According score, user raise character and can get present.
 
 ````
 
