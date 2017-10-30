@@ -56,6 +56,11 @@ Show assignment deadline and department schedule with graphics.
      ->Person who answered many question get advantages. 
        According score, user raise character and can get present.
 
+4. We give 20 eggs to first visiting person.
+   When person ask questions, they need 2 eggs.
+   Person who answered questions get basically 2 eggs, and according to satisfy search result, they get more eggs.
+  (eggs=advantages)
+
 ````
 ****
 > # **_Required technology_**
