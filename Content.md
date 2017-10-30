@@ -1,5 +1,5 @@
 ****
-> ### **_content_**
+> # **_content_**
 
 
 ***
@@ -33,18 +33,19 @@ For person who doesn’t want to get a push message.
 <br>
 <br>
 
-![schedule](http://postfiles12.naver.net/MjAxNzEwMzBfMTg1/MDAxNTA5MzYyMDY2MzU5.bu3qj19eSNohvgl9oQvKGBIOFg953CT4jxarAsB7HeQg.teCYhS9E5XwT-LLJZwKEincqjPNbvamBBEejCRHmBBgg.PNG.sg04041/timeline.png?type=w773)
+
 
 6. **Schedule** 
 Show assignment deadline and department schedule with graphics.
 
+![schedule](http://postfiles12.naver.net/MjAxNzEwMzBfMTg1/MDAxNTA5MzYyMDY2MzU5.bu3qj19eSNohvgl9oQvKGBIOFg953CT4jxarAsB7HeQg.teCYhS9E5XwT-LLJZwKEincqjPNbvamBBEejCRHmBBgg.PNG.sg04041/timeline.png?type=w773)
 
 ***
 
 
 <br>
 
-> ### _key features_
+> # **_key features_**
 
 ````
 
