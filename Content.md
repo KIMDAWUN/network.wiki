@@ -37,7 +37,11 @@ Show assignment deadline and department schedule with graphics.
 
 <br>
 
+****
 > # **_key features_**
+
+
+***
 
 ````
 
@@ -58,5 +62,7 @@ Show assignment deadline and department schedule with graphics.
 
 
 ***
+````
 1. Eclipse -> java, socket programming, GUI
 2. Database -> my sql
+````
