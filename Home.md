@@ -2,7 +2,7 @@
 # SoftStory! 
 ***
 
-![github](C:\Users\well\Desktop.png)
+![github](https://user-images.githubusercontent.com/32683894/32158491-43710d56-bd8c-11e7-8d00-c39b5a55bb27.PNG)
 
 > _what is softstory?_
 ```
