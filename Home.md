@@ -2,7 +2,7 @@
 # SoftStory! 
 ***
 
-![github](http://blog.naver.com/storyphoto/viewer.jsp?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzEwMzBfNjIg%2FMDAxNTA5MzYyMDU5NDk0.SXjT_OfFaf0x_4ZdEwQkHYd1i1AzMwGYmdX2HCBTyb8g.q3cQsAXMdb8iJUKgmoSmMyFBo414n1Nv3dAOiLGY49Qg.PNG.sg04041%2FCharacter.png)
+![github](http://blog.naver.com/sg04041/221128799779)
 > _what is softstory?_
 ```
 
