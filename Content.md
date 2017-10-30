@@ -1,3 +1,4 @@
+****
 > _content_
 
 ````
@@ -28,12 +29,23 @@ Show assignment deadline and department schedule with graphics.
 ````
 
 1. Increase response rate
-	-> Selecting specific person is more effective to get response.
+     -> Selecting specific person is more effective to get response.
  
 2. Prevent cheating problem
-	-> If someone cheat other's idea or code, then get warning. When someone get 3 warnings, then that person will be kicked out.
+     -> If someone cheat other's idea or code, then get warning. When someone get 3 warnings, then that person will be kicked out.
 
 3. Person who answered question get advantage
-	->Person who answered many question get advantages. According score, user raise character and can get present.
+     ->Person who answered many question get advantages. According score, user raise character and can get present.
 
 ````
+**
+
+----
+
+**# 
+
+----
+
+----
+
+----
