@@ -7,7 +7,7 @@
 > _what is softstory?_
 ```
 
-- Space for talking and advising about code.
+- Space for talking and advising about **************code**************.
   Furthermore, communication space for talking our questions and worries. 
 
 ```
