@@ -23,7 +23,6 @@ According to the response score, the character change.
 ![character](http://postfiles1.naver.net/MjAxNzEwMzBfNjIg/MDAxNTA5MzYyMDU5NDk0.SXjT_OfFaf0x_4ZdEwQkHYd1i1AzMwGYmdX2HCBTyb8g.q3cQsAXMdb8iJUKgmoSmMyFBo414n1Nv3dAOiLGY49Qg.PNG.sg04041/Character.png?type=w773)
 
 <br>
-<br>
 
 5. **Setting** 
 For person who doesn’t want to get a push message.
