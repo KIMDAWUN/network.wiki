@@ -1,5 +1,5 @@
 ***
-# Welcome to the SoftStory! 
+# SoftStory! 
 ***
 
 소프트스토리 이미지 넣기
