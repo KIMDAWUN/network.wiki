@@ -18,8 +18,7 @@ Chatting with real friend and person who answered recently
 
 4. **Character** <br>
 According to the response score, the character change.
-![aaa](https://user-images.githubusercontent.com/32411102/32169320-5fd44392-bdb3-11e7-9133-4b1d248fc3c7.png)
-
+![chicken](https://user-images.githubusercontent.com/32411102/32169380-8d406f4a-bdb3-11e7-85cc-55fdf2420768.png)
 <br>
 
 5. **Setting** <br>
