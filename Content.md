@@ -2,24 +2,22 @@
 
 ````
 
-1. Sign up
+1. Sign up & Login
 (name, student number, year, confident language, taken course, taking course)
 
-2. Login
-
-3. Asking question
+2. Asking question
 Select language and course -> Submit -> Server select 2 people randomly
 
-4. Messenger
+3. Messenger
 Chating with real friend and person who answered recently
 
-5. Character
+4. Character
 According to the response score, the character change.
 
-6. Setting
+5. Setting
 For person who doesn’t want to get a push message.
 
-7. Schedule
+6. Schedule
 Show assignment deadline and department schedule with graphics.
 
 
