@@ -2,7 +2,7 @@
 # SoftStory! 
 ***
 
-소프트스토리 이미지 넣기
+<img src="C:\Users\well\Desktop" >
 
 > _what is softstory?_
 ```
