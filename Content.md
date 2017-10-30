@@ -31,9 +31,6 @@ For person who doesn’t want to get a push message.
 
 6. **Schedule** <br> 
 Show assignment deadline and department schedule with graphics.
-
-![schedule](http://postfiles12.naver.net/MjAxNzEwMzBfMTg1/MDAxNTA5MzYyMDY2MzU5.bu3qj19eSNohvgl9oQvKGBIOFg953CT4jxarAsB7HeQg.teCYhS9E5XwT-LLJZwKEincqjPNbvamBBEejCRHmBBgg.PNG.sg04041/timeline.png?type=w773)
-
 ![bom](https://user-images.githubusercontent.com/32411102/32169277-31dcfc2c-bdb3-11e7-8a84-878e6e65018f.png)
 
 ***
