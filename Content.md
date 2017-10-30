@@ -18,7 +18,7 @@ Chatting with real friend and person who answered recently
 
 4. **Character** <br>
 According to the response score, the character change.
-![character](http://postfiles1.naver.net/MjAxNzEwMzBfNjIg/MDAxNTA5MzYyMDU5NDk0.SXjT_OfFaf0x_4ZdEwQkHYd1i1AzMwGYmdX2HCBTyb8g.q3cQsAXMdb8iJUKgmoSmMyFBo414n1Nv3dAOiLGY49Qg.PNG.sg04041/Character.png?type=w773)
+![aaa](https://user-images.githubusercontent.com/32411102/32169320-5fd44392-bdb3-11e7-9133-4b1d248fc3c7.png)
 
 <br>
 
