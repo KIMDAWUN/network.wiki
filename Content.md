@@ -38,14 +38,4 @@ Show assignment deadline and department schedule with graphics.
      ->Person who answered many question get advantages. According score, user raise character and can get present.
 
 ````
-**
 
-----
-
-**# 
-
-----
-
-----
-
-----
