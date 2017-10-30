@@ -53,4 +53,10 @@ Show assignment deadline and department schedule with graphics.
        According score, user raise character and can get present.
 
 ````
+****
+> # **_Required technology_**
 
+
+***
+1. Eclipse -> java, socket programming, GUI
+2. Database -> my sql
