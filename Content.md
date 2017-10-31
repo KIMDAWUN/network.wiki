@@ -32,6 +32,7 @@ Person who doesn't want to receive a push message can set up to not to get a pus
 
 6. **Schedule** <br> 
 Show assignment deadline and department schedule with graphics.
+
 ![deadline](https://user-images.githubusercontent.com/33218837/32211457-f8569168-be55-11e7-806d-ad7eb0f3079d.PNG)
 
 ***
