@@ -23,7 +23,7 @@ According to the response score(advantage), the character change.
 **For specific contents for advantage, please see third key feature.<br><br>
 
 5. **Setting** <br>
-For person who doesn’t want to get a push message.<br>
+Person who doesn't want to receive a push message can set up to not to get a push message.<br>
 
 <br>
 
