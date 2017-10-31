@@ -15,7 +15,7 @@ And the random selection considers the survey that the user did when they sign-u
 <br>
 
 3. **Messenger** <br>
-Chatting with real friend and person who answered recently
+Chatting with real friend and person who answered recently.
 <br>
 
 4. **Character** <br>
