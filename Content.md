@@ -11,7 +11,7 @@ Survey contents contain [name, student number, year, confident language, taken c
     
 2. **Asking question** <br>
 Select language and course -> Submit -> Server select 2 people randomly<br>
-And the random selection is considered the survey that the user did when they sign-up.
+And the random selection considers the survey that the user did when they sign-up.
 <br>
 
 3. **Messenger** <br>
