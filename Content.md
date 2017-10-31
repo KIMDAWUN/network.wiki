@@ -20,7 +20,7 @@ Chatting with real friend and person who answered recently
 4. **Character** <br>
 According to the response score(advantage), the character change.
 ![chicken](https://user-images.githubusercontent.com/32411102/32169380-8d406f4a-bdb3-11e7-85cc-55fdf2420768.png)
-**For specific contents for advantage, see third key feature.<br><br>
+**For specific contents for advantage, please see third key feature.<br><br>
 
 5. **Setting** <br>
 For person who doesn’t want to get a push message.<br>
