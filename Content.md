@@ -5,35 +5,31 @@
 ***
 
 1. **Sign up & Login** <br>
-(name, student number, year, confident language, taken course, taking course)
+When a person sign up for a program, they should do a brief survey.
+Survey contents contain [name, student number, year, confident language, taken course, taking course].
 <br>
     
 2. **Asking question** <br>
 Select language and course -> Submit -> Server select 2 people randomly
 <br>
 
-3. **Messenger** 
-<br>
+3. **Messenger** <br>
 Chatting with real friend and person who answered recently
 <br>
 
-4. **Character** 
-<br>
-According to the response score, the character change.
+4. **Character** <br>
+According to the response score(advantage), the character change.
 ![chicken](https://user-images.githubusercontent.com/32411102/32169380-8d406f4a-bdb3-11e7-85cc-55fdf2420768.png)
-<FONT COLOR="RED">**For specific contents for advantage see key features number 4 and 5.</FONT><br>
+**For specific contents for advantage, see third key feature.<br>
+
+5. **Setting** <br>
+For person who doesn’t want to get a push message.<br>
 
 <br>
-5. **Setting** 
-<br>
-For person who doesn’t want to get a push message.
-
-<br>
 
 
 
-6. **Schedule**
-<br> 
+6. **Schedule** <br> 
 Show assignment deadline and department schedule with graphics.
 ![bom](https://user-images.githubusercontent.com/32411102/32169277-31dcfc2c-bdb3-11e7-8a84-878e6e65018f.png)
 
