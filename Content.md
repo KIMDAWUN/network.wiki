@@ -5,7 +5,7 @@
 ***
 
 1. **Sign up & Login** <br>
-When a person sign up for a program, they should do a brief survey.
+When a person sign up for a program, they should do a brief survey.<br>
 Survey contents contain [name, student number, year, confident language, taken course, taking course].
 <br>
     
