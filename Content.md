@@ -19,7 +19,7 @@ Chatting with real friend and person who answered recently.
 <br>
 
 4. **Character** <br>
-According to the response score(advantage), the character change.
+According to the response score(advantage), the character changes.
 ![chicken](https://user-images.githubusercontent.com/32411102/32169380-8d406f4a-bdb3-11e7-85cc-55fdf2420768.png)
 **For specific contents for advantage, please see third key feature.<br><br>
 
@@ -31,7 +31,7 @@ Person who doesn't want to receive a push message can set up to not to get a pus
 
 
 6. **Schedule** <br> 
-Show assignment deadline and department schedule with graphics.
+Show assignment deadlines and department schedules with graphics.
 
 ![deadline](https://user-images.githubusercontent.com/33218837/32211457-f8569168-be55-11e7-806d-ad7eb0f3079d.PNG)
 
