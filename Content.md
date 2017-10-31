@@ -5,8 +5,7 @@
 ***
 
 1. **Sign up & Login** <br>
-When a person sign up for a program, they should do a brief survey.<br>
-Survey contents contain [name, student number, year, confident language, taken course, taking course].
+(name, student number, year, confident language, taken course, taking course)
 <br>
     
 2. **Asking question** <br>
@@ -21,7 +20,7 @@ Chatting with real friend and person who answered recently
 According to the response score, the character change.
 ![chicken](https://user-images.githubusercontent.com/32411102/32169380-8d406f4a-bdb3-11e7-85cc-55fdf2420768.png)
 <br>
-**For specific contents for advantage see key features number 3.<br>
+<FONT COLOR="RED">**For specific contents for advantage see key features number 4 and 5.</FONT><br>
 
 5. **Setting** <br>
 For person who doesn’t want to get a push message.
@@ -46,22 +45,17 @@ Show assignment deadline and department schedule with graphics.
 ***
 
 ````
+“increase response rate”
+->selecting a specific person with proper condition
 
-1. Increase response rate
-     -> Selecting a specific person is more effective to get response.
- 
-2. Prevent cheating problem
-     -> If someone cheat other's idea or code, then get warning. 
-        When someone get 3 warnings, then that person will be kicked out.
+“prevent cheating problem”
+->if someone cheat other’s idea or code, then get warning. When someone get 3 warnings, then that person will be kicked out.
 
-3. Person who answered question gets advantage
-     ->Person who answered many question get advantages. 
-       According score, user raise character and can get present.
+“way of operation for eggs”
+   We give 20 eggs to first visiting person.
+->person who ask the question : to ask question, they should spend 2 eggs
+->person who answer the question : get basically 2 eggs from the person who ask questions, and according to the satisfy survey result, person who answered can get more eggs from program manager. When the number of eggs reaches the goal, they receive a gift.
 
-4. We give 20 eggs to first visiting person.
-   When person ask questions, they need 2 eggs.
-   Person who answered questions get basically 2 eggs, and according to satisfy search result, they get more eggs.
-  (eggs=advantages)
 
 ````
 ****
