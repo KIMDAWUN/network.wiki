@@ -57,7 +57,8 @@ Show assignment deadlines and department schedules with graphics.
    We give 20 eggs to first visiting person.
 ->person who ask the question : to ask question, they should spend 2 eggs
 ->person who answer the question : get basically 2 eggs from the person who ask questions, 
-                                   and according to the satisfy survey result, person who answered can get more eggs from program manager. When the number of eggs reaches the goal, they receive a gift.
+                                   and according to the satisfy survey result, person who answered can get more eggs from program manager. 
+                                   When the number of eggs reaches the goal, they receive a gift.
 
 
 ````
