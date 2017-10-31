@@ -1,7 +1,9 @@
 ***
 # SoftStory! 
 ***
-
+<style type="text/css">
+h2{color:blue;}
+</style>
 > _<h2>what is softstory?</h2>_
 ```
 
