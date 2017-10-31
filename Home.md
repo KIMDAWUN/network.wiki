@@ -1,10 +1,7 @@
 ***
 # SoftStory! 
 ***
-<style type="text/css">
-h2{color:blue;}
-</style>
-> _<h2>what is softstory?</h2>_
+> _<h2 color:blue>what is softstory?</h2>_
 ```
 
 - Space for talking and advising about code.
