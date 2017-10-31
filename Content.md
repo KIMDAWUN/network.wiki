@@ -20,6 +20,7 @@ Chatting with real friend and person who answered recently
 According to the response score, the character change.
 ![chicken](https://user-images.githubusercontent.com/32411102/32169380-8d406f4a-bdb3-11e7-85cc-55fdf2420768.png)
 <br>
+<font color="red">**For specific contents for advantage see key features number 4 and 5.</font><br>
 
 5. **Setting** <br>
 For person who doesn’t want to get a push message.
