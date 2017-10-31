@@ -67,5 +67,5 @@ Show assignment deadlines and department schedules with graphics.
 ***
 ````
 1. Eclipse -> java, socket programming, GUI
-2. Database -> my sql
+2. MySQL -> database
 ````
