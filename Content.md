@@ -52,7 +52,7 @@ Show assignment deadline and department schedule with graphics.
      -> If someone cheat other's idea or code, then get warning. 
         When someone get 3 warnings, then that person will be kicked out.
 
-3. Person who answered question get advantage
+3. Person who answered question gets advantage
      ->Person who answered many question get advantages. 
        According score, user raise character and can get present.
 
