@@ -1,7 +1,7 @@
 ***
 # SoftStory! 
 ***
-> _<h2>what is softstory?</h2>_
+> _<h2> what is softstory?</h2>_
 ```
 
 - Space for talking and advising about code.
