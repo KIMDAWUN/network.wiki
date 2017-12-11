@@ -8,6 +8,6 @@
 * **11/21 \~ 11/27** : materialize server, create character, add d-day function into schedule_view<br>
 * **11/30** : second meeting with TA<br>
 * **11/28 \~ 12/04** : create function that can check "the number of eggs that I have", materialize setting_view<br>
-* **12/05 \~ 12/11** : <br>
+* **12/05 \~ 12/11** : materialize server<br>
 
     
