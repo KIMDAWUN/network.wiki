@@ -50,7 +50,7 @@ User choose whether get push message or not<br>
 > # **_DATABASE_**
 <br>
 >Tables in softstory database<br>
-![tables](https://user-images.githubusercontent.com/32411102/34210074-ecd71aca-e5d7-11e7-865c-56e5f79f2dfc.png)
+![table](https://user-images.githubusercontent.com/32411102/34212134-b2a9bc34-e5de-11e7-9713-4f9e519b3837.png)
 
 <br>>Member<br>
 ![member](https://user-images.githubusercontent.com/32411102/34210307-c61b22f4-e5d8-11e7-9482-e29746abe14e.png)
