@@ -49,7 +49,6 @@ User choose whether get push message or not<br>
 ![default](https://user-images.githubusercontent.com/32411102/34211193-aaf9ad76-e5db-11e7-8b17-161311da89fc.png)
 ![pushoff](https://user-images.githubusercontent.com/32411102/34211326-0915b6de-e5dc-11e7-8cd9-cf495359cbbe.png)
 
-<br>
 > # **_DATABASE_**
 > # **_DATABASE_**
 <br>
