@@ -4,6 +4,8 @@
 
 ***
 
+> # **_About_**
+
 ****About Soft Story****<br>
 Space for talking and advicing about code. <br>
 Furthermore, we can communicate about our questions and worries in SOFT STORY!
@@ -30,6 +32,8 @@ Making space for cooperation and development.<br>
 
 **Database**
 >Schedule
+![schedule](https://user-images.githubusercontent.com/32411102/34209671-7696aea8-e5d6-11e7-8d54-376844d3a518.png)
+
 
 ****
 > # **_key features_**
