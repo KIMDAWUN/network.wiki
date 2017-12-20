@@ -35,6 +35,8 @@ If someone is selected then receive message and warning. Like..<br>
 5. **Schedule** <br>
 User can add user's schedule.<br>
 ![default](https://user-images.githubusercontent.com/32411102/34211447-736a2a6a-e5dc-11e7-928b-c9ebb90d4a31.png)<br>
+According D-day, color is change.
+![table](https://user-images.githubusercontent.com/32411102/34212366-71519792-e5df-11e7-8ba2-a1752db6e240.png)
 
 6. **Messenger** <br>
 Current connected user can chat on Messenger View<br>
