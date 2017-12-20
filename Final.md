@@ -31,7 +31,7 @@ Making space for cooperation and development.<br><br>
 7. **Setting** <br>
 
 > # **_DATABASE_**<br>
-<br>>Tables in softstory database<br>
+>Tables in softstory database<br>
 ![tables](https://user-images.githubusercontent.com/32411102/34210074-ecd71aca-e5d7-11e7-865c-56e5f79f2dfc.png)
 
 <br>>Member<br>
