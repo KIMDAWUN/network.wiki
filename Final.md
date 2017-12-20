@@ -50,8 +50,7 @@ User choose whether get push message or not<br>
 ![pushoff](https://user-images.githubusercontent.com/32411102/34211326-0915b6de-e5dc-11e7-8cd9-cf495359cbbe.png)
 
 > # **_DATABASE_**
-> # **_DATABASE_**
-<br>
+
 >Tables in softstory database<br>
 <br>>Member<br>
 ![member](https://user-images.githubusercontent.com/32411102/34210307-c61b22f4-e5d8-11e7-9482-e29746abe14e.png)
