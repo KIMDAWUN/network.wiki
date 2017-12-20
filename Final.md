@@ -3,18 +3,18 @@
 
 
 ***
+<br><br>
 
-> # **_About_**
-
-****About Soft Story****<br>
+> # **_About Soft Story_**
+<br>
 Space for talking and advicing about code. <br>
 Furthermore, we can communicate about our questions and worries in SOFT STORY!
-<br>
+<br><br>
 
-****Our GOAL****<br>
-Making space for cooperation and development.<br>
+> # **_Our GOAL_**<br>
+Making space for cooperation and development.<br><br>
 
-****Content****<br>
+> # **_Content_**<br>
 1. **Login** <br>
 
 2. **Main** <br>
@@ -30,9 +30,24 @@ Making space for cooperation and development.<br>
 
 7. **Setting** <br>
 
-**Database**
->Schedule
-![schedule](https://user-images.githubusercontent.com/32411102/34209671-7696aea8-e5d6-11e7-8d54-376844d3a518.png)
+> # **_DATABASE_**<br>
+<br>>Tables in softstory database<br>
+![tables](https://user-images.githubusercontent.com/32411102/34210074-ecd71aca-e5d7-11e7-865c-56e5f79f2dfc.png)
+
+<br>>Member<br>
+![member](https://user-images.githubusercontent.com/32411102/34210307-c61b22f4-e5d8-11e7-9482-e29746abe14e.png)
+
+<br>>Course<br>
+![course](https://user-images.githubusercontent.com/32411102/34209991-a2a217de-e5d7-11e7-8ebe-0edd53d6c6f1.png)
+
+<br>>CurrentUser<br>
+![currenuser](https://user-images.githubusercontent.com/32411102/34209967-931f9d90-e5d7-11e7-8111-f5e9fbdfb374.png)
+
+<br>>Language<br>
+![language](https://user-images.githubusercontent.com/32411102/34210446-38acb0b2-e5d9-11e7-9230-2e496916ec3e.png)
+
+<br>>Schedule<br>
+![schedule](https://user-images.githubusercontent.com/32411102/34210530-7efe5188-e5d9-11e7-9e45-8ca89c2e9f3d.png)
 
 
 ****
