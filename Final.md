@@ -18,6 +18,7 @@ Making space for cooperation and development.<br><br>
 ![default](https://user-images.githubusercontent.com/32411102/34210879-b19dbb8c-e5da-11e7-830c-c6101bb70e01.png)
 
 2. **Main** <br>
+According number of egg, character is change.
 ![default](https://user-images.githubusercontent.com/32411102/34210691-1da9847e-e5da-11e7-866d-6f79879d8e1d.png)
 
 3. **Joining** <br>
@@ -92,18 +93,9 @@ User choose whether get push message or not<br>
 ````
 <br>
 Click the chick icon on main view, you can check your number of eggs.
-![default](https://user-images.githubusercontent.com/32411102/34211633-1029b78a-e5dd-11e7-9c16-b47f304ddc30.png)
-<br>
-![egg](https://user-images.githubusercontent.com/32411102/34211605-f4b300d8-e5dc-11e7-9133-aa8a5d7cffbc.png)
 <br>
 If your number of eggs over 150, then you can get gift.<br>
 User put phone number, then manger send gift.<br>
-![default](https://user-images.githubusercontent.com/32411102/34211999-377222cc-e5de-11e7-944f-49e30402bcf3.png)
-
-
-<br>
->>>Character is change according eggs num
-
 
 ****
 > # **_Required technology_**
