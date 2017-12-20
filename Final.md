@@ -4,7 +4,7 @@
 
 ***
 
-**About Soft Story**
+******About Soft Story**<br>
 Space for talking and advicing about code. <br>
 Furthermore, we can communicate about our questions and worries in SOFT STORY!
 <br>
