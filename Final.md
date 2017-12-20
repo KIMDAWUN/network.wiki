@@ -6,7 +6,6 @@
 <br><br>
 
 > # **_About Soft Story_**
-<br>
 Space for talking and advicing about code. <br>
 Furthermore, we can communicate about our questions and worries in SOFT STORY!
 <br><br>
@@ -16,21 +15,40 @@ Making space for cooperation and development.<br><br>
 
 > # **_Content_**<br>
 1. **Login** <br>
+![default](https://user-images.githubusercontent.com/32411102/34210879-b19dbb8c-e5da-11e7-830c-c6101bb70e01.png)
 
 2. **Main** <br>
+![default](https://user-images.githubusercontent.com/32411102/34210691-1da9847e-e5da-11e7-866d-6f79879d8e1d.png)
 
 3. **Joining** <br>
+![default](https://user-images.githubusercontent.com/32411102/34210736-42e7a1da-e5da-11e7-8c29-031a0c693f18.png)
 
 4. **Question** <br>
+![default](https://user-images.githubusercontent.com/32411102/34210928-d6b7b04e-e5da-11e7-8ba3-6c82f2aa9900.png)
+
+And questioner click OK button, then server select 2 people randomly according conditions.<br>
+If someone is selected then receive message and warning. Like..<br>
+![default](https://user-images.githubusercontent.com/32411102/34211006-22c09e88-e5db-11e7-8968-36b4a37b160c.png)
+<br> And selected person submit the question, then chatting room is made.<br>
+![chatting room](https://user-images.githubusercontent.com/32411102/34211136-8369c4b2-e5db-11e7-9464-197c79b42cf9.png)
 
 5. **Schedule** <br>
-
+User can add user's schedule.<br>
+![default](https://user-images.githubusercontent.com/32411102/34211447-736a2a6a-e5dc-11e7-928b-c9ebb90d4a31.png)<br>
 
 6. **Messenger** <br>
+Current connected user can chat on Messenger View<br>
+If choose someone on the list, then 1:1 chatting room is made.<br>
+![default](https://user-images.githubusercontent.com/32411102/34211239-d8a6486a-e5db-11e7-9a4d-36636144364d.png)
 
 7. **Setting** <br>
+User choose whether get push message or not<br>
+![default](https://user-images.githubusercontent.com/32411102/34211193-aaf9ad76-e5db-11e7-8b17-161311da89fc.png)
+![pushoff](https://user-images.githubusercontent.com/32411102/34211326-0915b6de-e5dc-11e7-8cd9-cf495359cbbe.png)
 
-> # **_DATABASE_**<br>
+<br>
+> # **_DATABASE_**
+<br>
 >Tables in softstory database<br>
 ![tables](https://user-images.githubusercontent.com/32411102/34210074-ecd71aca-e5d7-11e7-865c-56e5f79f2dfc.png)
 
@@ -69,9 +87,22 @@ Making space for cooperation and development.<br><br>
 ->person who answer the question : get basically 2 eggs from the person who ask questions, 
                                    and according to the satisfy survey result, person who answered can get more eggs from program manager. 
                                    When the number of eggs reaches the goal, they receive a gift.
-
-
 ````
+<br>
+Click the chick icon on main view, you can check your number of eggs.
+![default](https://user-images.githubusercontent.com/32411102/34211633-1029b78a-e5dd-11e7-9c16-b47f304ddc30.png)
+<br>
+![egg](https://user-images.githubusercontent.com/32411102/34211605-f4b300d8-e5dc-11e7-9133-aa8a5d7cffbc.png)
+<br>
+If your number of eggs over 150, then you can get gift.<br>
+User put phone number, then manger send gift.<br>
+![default](https://user-images.githubusercontent.com/32411102/34211797-89d14382-e5dd-11e7-8922-db7fe0cc7bc3.png)
+
+
+<br>
+>>>Character is change according eggs num
+
+
 ****
 > # **_Required technology_**
 
