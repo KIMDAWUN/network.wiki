@@ -89,7 +89,8 @@ User choose whether get push message or not<br>
                                    When the number of eggs reaches the goal, they receive a gift.
 ````
 <br>
-Click the chick icon on main view, you can check your number of eggs.
+Click the chick icon on main view, you can check your number of eggs.<br>
+![default](https://user-images.githubusercontent.com/32411102/34212945-37cc9e66-e5e1-11e7-936e-88c16442a741.png)
 <br>
 If your number of eggs over 150, then you can get gift.<br>
 User put phone number, then manger send gift.<br>
