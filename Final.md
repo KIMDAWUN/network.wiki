@@ -4,15 +4,15 @@
 
 ***
 
-******About Soft Story**<br>
+****About Soft Story****<br>
 Space for talking and advicing about code. <br>
 Furthermore, we can communicate about our questions and worries in SOFT STORY!
 <br>
 
-**Our GOAL**
+****Our GOAL****<br>
 Making space for cooperation and development.<br>
 
-**Content**
+****Content****<br>
 1. **Login** <br>
 
 2. **Main** <br>
