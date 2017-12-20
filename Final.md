@@ -96,7 +96,7 @@ Click the chick icon on main view, you can check your number of eggs.
 <br>
 If your number of eggs over 150, then you can get gift.<br>
 User put phone number, then manger send gift.<br>
-![default](https://user-images.githubusercontent.com/32411102/34211797-89d14382-e5dd-11e7-8922-db7fe0cc7bc3.png)
+![default](https://user-images.githubusercontent.com/32411102/34211999-377222cc-e5de-11e7-944f-49e30402bcf3.png)
 
 
 <br>
